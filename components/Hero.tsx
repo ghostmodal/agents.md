@@ -55,6 +55,12 @@ export default function Hero() {
             <GitHubIcon className="w-4 h-4 text-current" />
             View on GitHub
           </a>
+          <a
+             href="/orchestrator"
+             className="inline-block px-5 py-3 rounded-full border border-blue-500 text-blue-600 dark:text-blue-400 text-sm font-medium text-center hover:bg-blue-50 dark:hover:bg-blue-900/20"
+           >
+             Try Orchestrator
+           </a>
         </div>
         </div>
         <div className="w-full md:max-w-none">
